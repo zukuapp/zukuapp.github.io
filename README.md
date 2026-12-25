@@ -1,7 +1,7 @@
 <!-- BEGIN ZUKU OFFICIAL BRAND -->
 <!-- markdownlint-disable MD033 MD041 -->
 <p align="center">
-  <a href="https://docs.zuzunza.com/">
+  <a href="https://zuku.kr/">
     <picture>
       <source media="(prefers-color-scheme: dark)"
         srcset="docs/branding/zuku-logo-dark.png">
@@ -14,7 +14,19 @@
 <!-- markdownlint-enable MD033 MD041 -->
 <!-- END ZUKU OFFICIAL BRAND -->
 
-![version](https://img.shields.io/badge/version-v27.26102701-informational)
+<!-- markdownlint-disable MD013 MD033 -->
+<p align="center">
+  <a href="https://zuku.kr/w/updates"><img alt="ZUKU 엔진 Shizuku III" src="https://img.shields.io/badge/ZUKU-Shizuku%20III-00BCF2"></a>
+  <img alt="CoreEngine XP" src="https://img.shields.io/badge/CoreEngine-XP-EC008C">
+  <a href="CHANGELOG.md"><img alt="버전 v27.26102701" src="https://img.shields.io/badge/version-v27.26102701-FFD600"></a>
+</p>
+<p align="center">
+  <a href="https://zuku.kr/">ZUKU</a> ·
+  <a href="https://docs.zuzunza.com/">개발 문서</a> ·
+  <a href="https://zuku.kr/w/updates">업데이트</a> ·
+  <a href="https://github.com/zukuapp/.github/blob/main/docs/repository-map.md">저장소 지도</a>
+</p>
+<!-- markdownlint-enable MD013 MD033 -->
 
 # ZUKU 개발자 사이트
 
@@ -25,7 +37,7 @@
 
 ## 개요
 
-이 저장소는 Trecillo가 만드는 ZUKU의 공식 GitHub Pages 소스입니다. 현재 버전은 `v27.26102701`입니다.
+이 저장소는 Trecillo가 만드는 ZUKU의 공식 GitHub Pages 소스입니다. 현재 버전은 `v27.26102701`입니다. ZUKU 서비스의 주소는 <https://zuku.kr/>이며, 현재 엔진은 10세대 **Shizuku III**(CoreEngine XP)입니다.
 
 - 첫 화면과 `/docs/`는 공개 도구, 파일 형식, API 계약을 안내하는 개발자 출발점입니다.
 - 제품 소개는 `/platform/` 이하에 있습니다.
